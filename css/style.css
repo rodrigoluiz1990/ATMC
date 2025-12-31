@@ -1,0 +1,347 @@
+/* =====================================================
+   RESET / BASE GLOBAL
+===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #eaeaea;
+}
+
+/* =====================================================
+   LAYOUT PRINCIPAL (ATM)
+===================================================== */
+.atm {
+  background: #fff;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* =====================================================
+   BANNER
+===================================================== */
+.banner img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+/* =====================================================
+   CORPO PRINCIPAL
+===================================================== */
+.corpo {
+  display: flex;
+}
+
+/* =====================================================
+   MENU DE CATEGORIAS
+===================================================== */
+.categorias {
+  width: 100px;
+  min-width: 100px;
+  background: #fff;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+  font-weight: bold;
+}
+
+.categoria {
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+.categoria.ativa {
+  opacity: 1;
+}
+
+.categoria img {
+  width: 50px;
+  height: 50px;
+}
+
+.categoria span {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* =====================================================
+   LISTA DE PRODUTOS
+===================================================== */
+.produtos {
+  flex: 1;
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+  overflow-y: auto;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(160px, 1fr)
+  );
+}
+
+/* =====================================================
+   CARD DE PRODUTO
+===================================================== */
+.produto-card {
+  max-width: 200px;
+  max-height: 200px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.produto-card img {
+  width: 100px;
+  margin-bottom: 6px;
+}
+
+.preco {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.produto-card h3 {
+  font-size: 12px;
+  text-align: center;
+  margin: 4px 0 8px;
+}
+
+/* =====================================================
+   CONTROLES DO PRODUTO
+===================================================== */
+.controle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.controle button {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+
+  font-size: 18px;
+  line-height: 1;
+}
+
+.menos {
+  background: #ccc;
+}
+
+.mais {
+  background: #2ecc71;
+  color: #fff;
+}
+
+.qtd {
+  font-weight: bold;
+}
+
+.btn-obs {
+  background: #ffffff;
+  margin-left: 10px;
+}
+
+/* =====================================================
+   RODAPÉ PRINCIPAL
+===================================================== */
+.rodape {
+  background: #f4f4f4;
+  border-top: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#statusPedido {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+#total {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+/* =====================================================
+   BOTÕES PADRÃO
+===================================================== */
+
+.acoes {
+  display: flex;
+  flex-direction: column (1);
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  width: 100%;
+  max-width: 320px;
+
+  min-height: 20px;
+  min-width: 200px;
+
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: bold;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+
+.btn-cancelar {
+  background: #ff5c5c;
+  color: #fff;
+}
+
+.btn-Finalizar {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn-pagar {
+  background: #2ecc71;
+  color: #fff;
+}
+
+.btn-confirmar {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.btn-pagamento {
+  background: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,.1);
+}
+
+.btn-pagamento.ativo {
+  outline: 3px solid #28a745;
+}
+
+
+/* =====================================================
+   TELA CONFIRMAR PEDIDO
+===================================================== */
+.tela-confirmar {
+  display: none;
+  flex-direction: column;
+  background: #efefef;
+}
+
+/* TOPO */
+.confirmar-topo {
+  background: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+/* =====================================================
+   RECIBO / RESUMO DO PEDIDO
+===================================================== */
+.recibo {
+  background: #fff;
+  margin: 10px;
+  border-radius: 6px;
+  padding: 16px;
+  flex: 1;
+}
+
+.recibo-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  margin-top: 50px;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.resumo-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.obs {
+  font-size: 12px;
+  color: #666;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.recibo-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
+  font-size: 16px;
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px;
+}
+
+/* =====================================================
+   TELA DE PAGAMENTO
+===================================================== */
+.tela-pagamento {
+  display: none;
+  flex-direction: column;
+  background: #f5f5f5;
+}
+
+/* TOPO */
+.pagamento-topo {
+  background: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.opcoes-pagamento {
+  display: grid;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  
+}

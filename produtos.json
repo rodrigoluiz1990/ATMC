@@ -1,0 +1,38 @@
+{
+  "mais-vendidos": [
+    {"id": 1, "nome": "Shark Burger 1", "preco": 23.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 10, "nome": "Combo Shark 1", "preco": 39.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 20, "nome": "Refrigerante Lata 1", "preco": 6.9, "img": "img/refri.png", "observacao": ""},
+    {"id": 30, "nome": "Sobremesa 1", "preco": 6.9, "img": "img/sobremesa.png", "observacao": ""}
+  ],
+
+  "combos": [
+    {"id": 10, "nome": "Combo Shark 1", "preco": 39.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 11, "nome": "Combo Shark 2", "preco": 39.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 12, "nome": "Combo Shark 3", "preco": 39.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 13, "nome": "Combo Shark 4", "preco": 39.9, "img": "img/burger.png", "observacao": ""}
+  ],
+
+  "hamburgueres": [
+    {"id": 1, "nome": "Shark Burger 1", "preco": 23.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 2, "nome": "Shark Burger 2", "preco": 24.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 3, "nome": "Shark Burger 3", "preco": 25.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 4, "nome": "Shark Burger 4", "preco": 26.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 5, "nome": "Shark Burger 5", "preco": 27.9, "img": "img/burger.png", "observacao": ""},
+    {"id": 6, "nome": "Shark Burger 6", "preco": 28.9, "img": "img/burger.png", "observacao": ""}
+  ],
+
+  "bebidas": [
+    {"id": 20, "nome": "Refrigerante Lata 1", "preco": 6.9, "img": "img/refri.png", "observacao": ""},
+    {"id": 21, "nome": "Refrigerante Lata 2", "preco": 6.9, "img": "img/refri.png", "observacao": ""},
+    {"id": 22, "nome": "Refrigerante Lata 3", "preco": 6.9, "img": "img/refri.png", "observacao": ""},
+    {"id": 23, "nome": "Refrigerante Lata 4", "preco": 6.9, "img": "img/refri.png", "observacao": ""}
+  ],
+
+  "sobremesas": [
+    {"id": 30, "nome": "Sobremesa 1", "preco": 6.9, "img": "img/sobremesa.png", "observacao": ""},
+    {"id": 31, "nome": "Sobremesa 2", "preco": 6.9, "img": "img/sobremesa.png", "observacao": ""},
+    {"id": 32, "nome": "Sobremesa 3", "preco": 6.9, "img": "img/sobremesa.png", "observacao": ""},
+    {"id": 33, "nome": "Sobremesa 4", "preco": 6.9, "img": "img/sobremesa.png", "observacao": ""}
+  ]
+}

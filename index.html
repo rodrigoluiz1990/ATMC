@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="atm">
+
+    <!-- BANNER -->
+    <header class="banner">
+      <img src="img/banner.jpg">
+    </header>
+
+    <!-- ÁREA CENTRAL -->
+    <div class="corpo">
+
+      <!-- MENU LATERAL -->
+      <aside class="categorias">
+
+        <div class="categoria ativa" data-categoria="mais-vendidos">
+          <img src="img/burger.png">
+          <span>Mais Vendidos</span>
+        </div>
+
+        <div class="categoria" data-categoria="combos">
+          <img src="img/burger.png">
+          <span>Combos</span>
+        </div>
+
+        <div class="categoria" data-categoria="hamburgueres">
+          <img src="img/burger.png">
+          <span>Hambúrgueres</span>
+        </div>
+
+        <div class="categoria" data-categoria="bebidas">
+          <img src="img/refri.png">
+          <span>Bebidas</span>
+        </div>
+
+        <div class="categoria" data-categoria="sobremesas">
+          <img src="img/sobremesa.png">
+          <span>Sobremesas</span>
+        </div>
+
+      </aside>
+
+
+      <!-- PRODUTOS -->
+      <section class="produtos" id="listaProdutos"></section>
+
+
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <span id="statusPedido">Seu pedido está vazio</span>
+      <strong id="total">R$ 0,00</strong>
+
+      <div class="acoes">
+        <button id="btnCancelar" class="btn btn-cancelar">Cancelar Pedido</button>
+        <button id="btnFinalizar" class="btn btn-pagar" disabled>Finalizar Pedido</button>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- CONFIRMAR PEDIDO -->
+  <div class="tela-confirmar">
+
+    <!-- TOPO -->
+    <header class="confirmar-topo">
+      <h2>Confirme seu pedido</h2>
+    </header>
+
+    <!-- RECIBO -->
+    <section class="recibo">
+
+      <div class="recibo-cabecalho">
+        <span class="pedido-id">Pedido #240</span>
+        <span class="hora" id="horaPedido">--:--</span>
+      </div>
+
+      <div class="linha-picote"></div>
+
+      <div class="recibo-itens" id="listaResumo"></div>
+
+      <div class="recibo-total">
+        <span>Total</span>
+        <strong id="totalResumo">R$ 0,00</strong>
+      </div>
+
+    </section>
+
+    <!-- BOTÕES -->
+    <footer class="acoes">
+      <button id="btnVoltar" class="btn btn-cancelar">Voltar ao Pedido</button>
+      <button id="btnConfirmar" class="btn btn-pagar">Pagar</button>
+    </footer>
+
+  </div>
+
+  <!-- PAGAMENTO -->
+  <div class="tela-pagamento">
+
+    <header class="pagamento-topo">
+      <h2>Forma de pagamento</h2>
+    </header>
+
+    <section class="opcoes-pagamento">
+
+      <button class="btn btn-pagamento" data-pagamento="pix">📱 PIX</button>
+      <button class="btn btn-pagamento" data-pagamento="credito">💳 Cartão de Crédito</button>
+      <button class="btn btn-pagamento" data-pagamento="debito">💳 Cartão de Débito</button>
+      <button class="btn btn-pagamento" data-pagamento="dinheiro">💵 Dinheiro</button>
+
+    </section>
+
+    <footer class="acoes">
+      <button id="btnVoltarPagamento" class="btn btn-cancelar">Voltar</button>
+      <button id="btnConfirmarPagamento" class="btn btn-pagar" disabled>Confirmar Pagamento</button>
+    </footer>
+
+  </div>
+
+
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
